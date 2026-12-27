@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "SteamHuntList",
+  "version": "0.1.0",
+  "description": "Shows on Steam's store and wishlist pages what stands in the way of 100% achievements.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://store.steampowered.com/app/*",
+        "https://store.steampowered.com/wishlist/*"
+      ],
+      "js": ["content.js"]
+    }
+  ]
+}

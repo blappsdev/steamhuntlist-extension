@@ -1,0 +1,21 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happens?
+      description: What you see, and what you expected instead. A screenshot helps.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Steam page
+      description: The address of the store page, or "wishlist". Leave out whose wishlist it is.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and version
+    validations:
+      required: true

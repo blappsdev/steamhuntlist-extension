@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-firefox
+zips
+.DS_Store
+.env
+*.local

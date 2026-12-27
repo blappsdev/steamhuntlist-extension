@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest something for the extension
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like it to do?
+      description: And what would that help you with?
+    validations:
+      required: true

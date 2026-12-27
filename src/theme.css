@@ -1,0 +1,25 @@
+/* The site's colors. */
+@theme {
+  --font-sans: 'Inter Variable', -apple-system, 'Segoe UI', sans-serif;
+  --color-page: #090d12;
+  --color-ink: #eef4f9;
+  --color-ink-muted: #b3c2cf;
+  --color-ink-faint: #93a7b9;
+  --color-link: #7ccdfb;
+  --color-link-hover: #b5e3fd;
+  --color-brand: #5fb4e8;
+  --color-brand-edge: #357fb0;
+  --color-placeholder: #8ba0b2;
+  --color-badge-ink: #071018;
+  --color-ok: #a9dc5c;
+  --color-ok-edge: #7eb137;
+  --color-caution: #f3c64f;
+  --color-caution-edge: #cf9b24;
+  --color-hard: #f28a48;
+  --color-hard-edge: #c9622a;
+  --color-impossible: #ec6a7e;
+  --color-impossible-edge: #c4445c;
+  --color-neutral: #2a3744;
+  --color-neutral-edge: #1f2a35;
+  --color-neutral-ink: #d3dfe8;
+}

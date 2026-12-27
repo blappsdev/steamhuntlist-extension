@@ -1,0 +1,34 @@
+{
+  "name": "steamhuntlist-extension",
+  "private": true,
+  "type": "module",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blappsdev/steamhuntlist-extension.git"
+  },
+  "scripts": {
+    "dev": "vite build --mode development --watch",
+    "build": "vite build",
+    "zip": "npm run build && node scripts/zip.js",
+    "test": "vitest run",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write . && eslint --fix",
+    "check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "@tanstack/eslint-config": "^0.4.0",
+    "@types/node": "^22.10.2",
+    "eslint": "^9.20.0",
+    "fflate": "^0.8.4",
+    "jsdom": "^28.1.0",
+    "prettier": "^3.8.1",
+    "tailwindcss": "^4.1.18",
+    "typescript": "^6.0.2",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.5",
+    "zod": "^4.6.7"
+  }
+}

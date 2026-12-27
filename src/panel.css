@@ -1,0 +1,9 @@
+@import 'tailwindcss' source(none);
+@import './theme.css';
+@source './panel.ts';
+@source './labelStyles.ts';
+
+/* The caption in a wishlist's row has Steam's font, like those around it. */
+:host {
+  font-family: inherit;
+}

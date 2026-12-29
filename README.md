@@ -2,7 +2,7 @@
 
 Shows on Steam's store and wishlist pages what stands in the way of 100% achievements: ones nobody can unlock anymore, multiplayer ones that few people play, paid DLC, and more. For Chrome, Edge and Firefox.
 
-**Not in the browser stores yet.** It gets its labels from steamhuntlist.com, which isn't live yet either.
+It gets its labels from [steamhuntlist.com](https://steamhuntlist.com). **Not in the browser stores yet:** until then, build it yourself.
 
 ![The panel on Left 4 Dead 2's store page: the label Hard, the reasons for it and a bar of its achievements.](docs/store.webp)
 
@@ -23,9 +23,11 @@ The build isn't minified, so you can read `content.js` in the installed extensio
 You need Node.js 22 or newer.
 
 ```bash
-npm install
+npm ci
 npm run build
 ```
+
+Chrome's version is then in `dist`, Firefox's in `dist-firefox`. The same commit always gives the same files, so you can compare them with what a store installed.
 
 - **Chrome and Edge:** open `chrome://extensions` or `edge://extensions`, turn on developer mode, choose **Load unpacked** and pick `dist`.
 - **Firefox:** open `about:debugging#/runtime/this-firefox`, choose **Load Temporary Add-on** and pick `dist-firefox/manifest.json`. It's gone after a restart.
@@ -47,7 +49,7 @@ How a game gets its label is decided on the site, not in here.
 
 ### Making a release
 
-Raise `version` in `public/manifest.json`, then run `npm run zip`. It writes a file for each store to `zips/`.
+Raise `version` in `public/manifest.json`, then run `npm run zip`. It writes a file for each store to `zips/`. The texts and images of the store pages are in [`docs/store`](docs/store/listing.md).
 
 ## License
 
